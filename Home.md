@@ -5,6 +5,4 @@ Below are links for two deployments of the datastore-support repo, one in a virt
 ## datastore-dev virtualbox vm
 
 * [building the datastore-dev vm](https://github.com/craigmcchesney/datastore-support/files/10501835/README-building-datastore-dev-vm.pdf)
-* [using the datastore-dev vm](https://github.com/craigmcchesney/datastore-support/files/10501846/README-using-datastore-dev-VM.pdf)
-
-## AWS testbed vm
+* [using the datastore-dev vm](https://github.com/craigmcchesney/datastore-support/files/10511387/README-using-datastore-dev-VM.pdf)
