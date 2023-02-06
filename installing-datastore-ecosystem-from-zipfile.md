@@ -1,0 +1,1 @@
+Below are the steps for installing and customizing the datastore ecosystem from zipfile.
