@@ -9,4 +9,4 @@ Below are links for two deployments of the datastore-support repo, one in a virt
 
 ## datastore ecosystem zipfile
 
-* [installing datastore ecosystem from zipfile]
+* [installing datastore ecosystem from zipfile]()
