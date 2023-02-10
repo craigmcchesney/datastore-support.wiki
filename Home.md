@@ -10,3 +10,5 @@ Below are links for two deployments of the datastore-support repo, one in a virt
 ## datastore ecosystem zipfile
 
 * [installing datastore ecosystem from zipfile](https://github.com/craigmcchesney/datastore-support/wiki/installing-datastore-ecosystem-from-zipfile)
+
+# developer notes and links
