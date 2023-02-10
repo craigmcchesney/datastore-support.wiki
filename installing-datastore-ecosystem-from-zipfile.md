@@ -27,22 +27,13 @@ create a new branch "aws-data-testbed" and switch to it
 * After customizing the environment variables, edit the login script (e.g., ".bashrc") to call the datastore environment setup script, e.g., "source ~/datastore/datastore-support/env/datastore-env".  This will add the custom environment variables in each new shell.
 * Restart the shell and check that the variables and path are properly defined e.g., "env | grep HOME" should show JAVA_HOME and M2_HOME, "which java" should show path to java executable, "which mvn" should show path to maven executable.
 
-## create symbolic link for web app
-
-Currently the directory for the JavaScript web application is a symbolic link under the server application directory.  You'll need to remove the old one and create a new one that reflects the proper directory name for the user on the new host:
-
-* rm ~/datastore/datastore-javascript/datastore-server-app/client
-** remove old symbolic link, probably incorrect on new host unless user name is the same
-* ln -s ~/datastore/datastore-javascript/datastore-web-app/ ./client
-** create symbolic link to web app under server app
-
 ## build datastore Java applications
 
 To build the datastore Java applications used by the ecosystem, run the script "~/datastore/datastore-support/bin/datastore-java-build".  This will use Maven to build the Java applications used in the ecosystem.
 
 ## build JavaScript applications
 
-TODO: script to build web and server apps
+To build and install the datastore JavaScript applications, run the "~/datastore/datastore-support/bin/javascript-build" script.  This will use npm to install the web and server applications, and create a static production build of the web app.
 
 ## create docker containers for support services
 
