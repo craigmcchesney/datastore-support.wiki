@@ -13,4 +13,6 @@ Below are links for two deployments of the datastore-support repo, one in a virt
 
 # developer notes and links
 
-* [bash script strategies](https://github.com/craigmcchesney/datastore-support/wiki/bash-script-strategies) to document lessons learned and suggest a consistent approach for certain aspects of bash script development.  Probably applicable beyond this repo (for me) but I'm parking it here for now so i can refer back to it!
+## bash script strategies
+
+I documented some [bash script strategies](https://github.com/craigmcchesney/datastore-support/wiki/bash-script-strategies) to summarize some lessons learned and suggest a consistent approach for certain aspects of bash script development.  Probably applicable beyond this repo (for me) but I'm parking it here for now so i can refer back to it!
