@@ -12,3 +12,5 @@ Below are links for two deployments of the datastore-support repo, one in a virt
 * [installing datastore ecosystem from zipfile](https://github.com/craigmcchesney/datastore-support/wiki/installing-datastore-ecosystem-from-zipfile)
 
 # developer notes and links
+
+* [bash script strategies](https://github.com/craigmcchesney/datastore-support/wiki/bash-script-strategies) to document lessons learned and suggest a consistent approach for certain aspects of bash script development.  Probably applicable beyond this repo (for me) but I'm parking it here for now so i can refer back to it!
